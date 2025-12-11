@@ -1,0 +1,211 @@
+import type { Category, ProductPartGroup } from '../types';
+
+export const sampleCategories: Category[] = [
+  {
+    id: 'cat-1',
+    name: 'Electronics',
+    description: 'Electronic components and devices',
+    iconConfig: {
+      icon: 'cpu',
+      color: '#1a1a2e',
+      backgroundColor: '#e3f2fd',
+      size: 'medium',
+    },
+  },
+  {
+    id: 'cat-2',
+    name: 'Accessories',
+    description: 'Additional accessories and peripherals',
+    iconConfig: {
+      icon: 'headphones',
+      color: '#e94560',
+      backgroundColor: '#fce4ec',
+      size: 'medium',
+    },
+  },
+  {
+    id: 'cat-3',
+    name: 'Components',
+    description: 'Hardware components',
+    iconConfig: {
+      icon: 'tool',
+      color: '#0f3460',
+      backgroundColor: '#e8f5e9',
+      size: 'medium',
+    },
+  },
+  {
+    id: 'cat-4',
+    name: 'Display',
+    description: 'Monitors and displays',
+    iconConfig: {
+      icon: 'monitor',
+      color: '#00b4d8',
+      backgroundColor: '#e0f7fa',
+      size: 'medium',
+    },
+  },
+];
+
+export const sampleProductPartGroups: ProductPartGroup[] = [
+  {
+    id: 'group-processor',
+    name: 'Processor',
+    categoryId: 'cat-1',
+    minSelection: 1,
+    maxSelection: 1,
+    parts: [
+      {
+        id: 'part-cpu-1',
+        name: 'Standard CPU',
+        description: 'Quad-core processor for everyday tasks',
+        price: 199.99,
+        categoryId: 'cat-1',
+        iconConfig: {
+          icon: 'cpu',
+          color: '#1a1a2e',
+          backgroundColor: '#e3f2fd',
+          size: 'small',
+        },
+        isRequired: true,
+      },
+      {
+        id: 'part-cpu-2',
+        name: 'Performance CPU',
+        description: 'Octa-core processor for heavy workloads',
+        price: 349.99,
+        categoryId: 'cat-1',
+        iconConfig: {
+          icon: 'cpu',
+          color: '#e94560',
+          backgroundColor: '#fce4ec',
+          size: 'small',
+        },
+        isRequired: true,
+      },
+      {
+        id: 'part-cpu-3',
+        name: 'Enthusiast CPU',
+        description: '12-core processor for extreme performance',
+        price: 599.99,
+        categoryId: 'cat-1',
+        iconConfig: {
+          icon: 'cpu',
+          color: '#06d6a0',
+          backgroundColor: '#e8f5e9',
+          size: 'small',
+        },
+        isRequired: true,
+      },
+    ],
+  },
+  {
+    id: 'group-display',
+    name: 'Display',
+    categoryId: 'cat-4',
+    minSelection: 1,
+    maxSelection: 2,
+    parts: [
+      {
+        id: 'part-display-1',
+        name: '24" Full HD Monitor',
+        description: '1920x1080 resolution, 60Hz refresh rate',
+        price: 149.99,
+        categoryId: 'cat-4',
+        iconConfig: {
+          icon: 'monitor',
+          color: '#0f3460',
+          backgroundColor: '#e0f7fa',
+          size: 'small',
+        },
+      },
+      {
+        id: 'part-display-2',
+        name: '27" QHD Monitor',
+        description: '2560x1440 resolution, 144Hz refresh rate',
+        price: 299.99,
+        categoryId: 'cat-4',
+        iconConfig: {
+          icon: 'monitor',
+          color: '#00b4d8',
+          backgroundColor: '#e0f7fa',
+          size: 'small',
+        },
+      },
+      {
+        id: 'part-display-3',
+        name: '32" 4K Monitor',
+        description: '3840x2160 resolution, professional color accuracy',
+        price: 499.99,
+        categoryId: 'cat-4',
+        iconConfig: {
+          icon: 'monitor',
+          color: '#118ab2',
+          backgroundColor: '#e0f7fa',
+          size: 'small',
+        },
+      },
+    ],
+  },
+  {
+    id: 'group-accessories',
+    name: 'Accessories',
+    categoryId: 'cat-2',
+    minSelection: 0,
+    maxSelection: 3,
+    parts: [
+      {
+        id: 'part-acc-1',
+        name: 'Wireless Headphones',
+        description: 'Noise-cancelling with 30hr battery',
+        price: 79.99,
+        categoryId: 'cat-2',
+        iconConfig: {
+          icon: 'headphones',
+          color: '#e94560',
+          backgroundColor: '#fce4ec',
+          size: 'small',
+        },
+      },
+      {
+        id: 'part-acc-2',
+        name: 'Webcam HD',
+        description: '1080p webcam with built-in microphone',
+        price: 59.99,
+        categoryId: 'cat-2',
+        iconConfig: {
+          icon: 'camera',
+          color: '#ef476f',
+          backgroundColor: '#fce4ec',
+          size: 'small',
+        },
+      },
+      {
+        id: 'part-acc-3',
+        name: 'USB-C Hub',
+        description: '7-in-1 hub with HDMI and card reader',
+        price: 49.99,
+        categoryId: 'cat-2',
+        iconConfig: {
+          icon: 'box',
+          color: '#ffd166',
+          backgroundColor: '#fff3e0',
+          size: 'small',
+        },
+      },
+      {
+        id: 'part-acc-4',
+        name: 'Wireless Mouse',
+        description: 'Ergonomic design with precision tracking',
+        price: 39.99,
+        categoryId: 'cat-2',
+        iconConfig: {
+          icon: 'settings',
+          color: '#0f3460',
+          backgroundColor: '#e3f2fd',
+          size: 'small',
+        },
+      },
+    ],
+  },
+];
